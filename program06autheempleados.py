@@ -1,0 +1,10 @@
+from services.serviceempleados import ServiceEmpleados
+print("Login empleados")
+service = ServiceEmpleados()
+apellido = input("Apellido: ")
+idempleado = input("Id Empleado: ")
+service.loginEmpleados( apellido, id)
+token = service.loginEmpleados(idempleado, id)
+emp = service.getPerfilEmpleado(token)
+print(f"{emp.apellido} {emp.Oficio} {emp.Departamento}")
+print("Fin de programa")
